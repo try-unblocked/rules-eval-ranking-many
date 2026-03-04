@@ -1,0 +1,10 @@
+{
+  "name": "rules-eval-ranking-many",
+  "version": "1.0.0",
+  "description": "Multi-domain project for testing repo rules ranking",
+  "scripts": {
+    "lint": "echo 'lint ok'",
+    "test": "echo 'tests ok'",
+    "build": "echo 'build ok'"
+  }
+}
